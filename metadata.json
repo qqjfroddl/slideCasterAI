@@ -1,0 +1,5 @@
+{
+  "name": "SlideCaster AI",
+  "description": "AI 생성 대본과 자막으로 PDF 슬라이드를 내레이션 영상으로 변환하세요.",
+  "requestFramePermissions": []
+}
